@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+html{
+    width: 1200px;
+    margin-inline: auto;
+    background-color:rgb(226, 222, 222);
+    font-family: "Noto Sans JP", sans-serif;
+}
+body{
+    background-color: beige;
+    height: 100vh;
+}
+*{
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+}
+
+header{
+    /* border: 2px solid springgreen; */
+    display: flex;
+    text-align: center;
+    background-color: rgba(98, 97, 97, 0.673);
+}
+
+header img{
+    width: 100px;
+    border-radius: 25%;
+    align-content: center;
+}
+
+header h2{
+    text-align: center;
+    color: aliceblue;
+}
+h2{
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    margin: auto;
+}
+
+/* header */
+
+
+.profile-peach{
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+}
+
+
+.peachpic{
+    width: 100px;
+    border-radius: 25%;
+    display: flex;
+    flex-direction: column;
+}
+
+.peach-name{
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+    font-size: 30px;
+}
+.chat1{
+    background-color: rgb(147, 219, 39);
+    border: 1px solid rgb(147, 219, 39);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 3%;
+    display: flex;
+    margin: 5px 7px;
+}
+.chat2{
+    background-color: rgb(147, 219, 39);
+    border: 1px solid rgb(147, 219, 39);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 3%;
+    display: flex;
+    margin: 5px 7px;
+}
+.chat3{
+    background-color: rgb(147, 219, 39);
+    border: 1px solid rgb(147, 219, 39);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 3%;
+    display: flex;
+    margin: 5px 7px;
+
+}
+.profile-kaida{
+    /* border: 2px solid red; */
+    display: flex;
+    align-items: center;
+    align-content: end;
+    
+    
+}
+
+
+.kaidapic{
+    width: 100px;
+    border-radius: 25%;
+    display: flex;
+    flex-direction: column;
+    margin-left:  auto;
+}
+
+.kaida-name{
+    margin-left: 900px;
+     font-size: 30px
+}
+.chat4{
+    background-color: rgb(147, 219, 39);
+    border: 1px solid rgb(147, 219, 39);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 3%;
+    display: flex;
+    margin-left: auto;
+    margin-right: 5px; 
+    margin-top: 7px;
+    margin-bottom: 7px;
+}
+.chat5{
+    background-color: rgb(147, 219, 39);
+    border: 1px solid rgb(147, 219, 39);
+    padding: 5px;
+    width: fit-content;
+    border-radius: 3%;
+    display: flex;
+    margin: 5px 7px;
+}
+input{
+    width: 1170px;
+}
